@@ -16,7 +16,8 @@ $linhas = file("orçamento.txt", FILE_IGNORE_NEW_LINES);
 
     foreach ($linhas as $linha) {
         $partes = explode(" | ", $linha);
-        
+        if ($partes[2] + $partes[3] >= $partes[0]) {
+            
 
 
      ?>
