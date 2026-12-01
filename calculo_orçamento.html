@@ -1,29 +1,35 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Orçamento</title>
 </head>
+
 <body>
-    <h1>Olá, faça o orçamento de seu Produto</h1>
-    <p></p>
-    <fieldset>
-        <form action="orçamento.php" method="post">
-            <label>Digite aqui seu saldo Maximo</label>
-            <input type="number" name="saldo" id="saldo">
+
+    <h1>Controle de Saldo</h1>
+
+    <form action="tabela.php" method="POST">
+        <fieldset>
+            Nome:
+            <input type="text" name="nome" required>
             <p></p>
-            <h2>Produto 1:</h2>
-            <label>Digite aqui o nome de seu Produto e o preço dele:</label>
-            <input type="text" name="nome" id="nome" placeholder="Nome do Produto">
-            <input type="number" name="preco" id="preco" placeholder="Preço do Produto">
-            <p></p> 
-            <h2>Produto 2:</h2>
-            <label>Digite aqui o nome de seu Produto e o preço dele:</label>
-            <input type="text" name="nome2" id="nome2" placeholder="Nome do Produto">
-            <input type="number" name="preco2" id="preco2" placeholder="Preço do Produto">
-            <p></p> 
-        </form>
-    </fieldset>
+            Toda a sua renda:
+            <input type="number" name="saldo" required>
+            <p></p>
+            Todos os gastos:
+            <input type="number" name="gasto" required>
+            <p></p>
+            Quanto dinheiro voce reserva:
+            <input type="number" name="reserva" required>
+            <p></p>
+            <button type="submit">Calcular</button>
+        </fieldset>
+    </form>
+
+    <a href="tabela.php">Ver tabela</a>
+
 </body>
+
 </html>
